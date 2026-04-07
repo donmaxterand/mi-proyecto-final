@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Consulta Profesional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Dr./Lic. Tu Nombre</h1>
+        <p>Especialista en [Tu Área]</p>
+    </header>
+
+    <section id="servicios">
+        <h2>Mis Servicios</h2>
+        <ul>
+            <li>Consulta General</li>
+            <li>Asesoría Especializada</li>
+        </ul>
+    </section>
+
+    <section id="contacto">
+        <h2>Agenda tu cita</h2>
+        <p>Haz clic abajo para escribirme por WhatsApp:</p>
+        <a href="https://wa.me" class="boton">Contactar por WhatsApp</a>
+    </section>
+</body>
+</html><section id="formulario">
+    <h2>Reserva tu consulta</h2>
+    <!-- Reemplaza "TU_EMAIL@EJEMPLO.COM" por tu correo real -->
+    <form action="https://formspree.io" method="POST">
+        <label>
+            Tu nombre completo:
+            <input type="text" name="nombre" placeholder="Ej: Juan Pérez" required>
+        </label>
+        
+        <label>
+            Tu correo electrónico:
+            <input type="email" name="email" placeholder="ejemplo@correo.com" required>
+        </label>
+        
+        <label>
+            Motivo de la consulta:
+            <textarea name="mensaje" placeholder="Cuéntame brevemente..." required></textarea>
+        </label>
+
+        <button type="submit">Enviar Solicitud</button>
+    </form>
+</section>
+
